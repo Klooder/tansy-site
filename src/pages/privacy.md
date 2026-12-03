@@ -33,7 +33,7 @@ Settings → Export creates CSV files of everything you have recorded, at any ti
 Tansy is not directed at children under 13.
 
 ## Changes
-The current version of this policy is always at https://klooder.github.io/tansy-site/privacy/ with its effective date.
+The current version of this policy is always at https://tansytracker.com/privacy/ with its effective date.
 
 ## Contact
 support@usesoftly.com

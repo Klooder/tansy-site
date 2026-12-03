@@ -1,6 +1,9 @@
 title: Menopause symptom checklist for your doctor — Tansy
 description: A free printable copy of the Greene Climacteric Scale, a 21-item menopause symptom checklist, and how Tansy fills it in from your diary.
 path: menopause-symptom-checklist-for-doctor/
+kind: guide
+updated: 2026-10-15
+campaign: site-greene-checklist
 ---
 # A menopause symptom checklist to take to your doctor
 

@@ -1,6 +1,9 @@
 title: Perimenopause symptom diary — Tansy
 description: A daily perimenopause diary that takes seconds: symptoms, sleep, mood, irregular periods and HRT, with nothing mandatory and no streaks.
 path: perimenopause-symptom-diary/
+kind: guide
+updated: 2026-10-15
+campaign: site-perimenopause-diary
 ---
 # A perimenopause symptom diary for irregular months
 
@@ -18,4 +21,4 @@ Mark a period when it starts and when it ends. Tansy never asks for a last-perio
 Add your HRT — patch, gel, spray, tablet or vaginal — and record each dose change on its date. The calendar and charts carry those dates, so you can look at the weeks before and after a change.
 
 ## Your data stays yours
-The diary lives on your iPhone. Export everything to CSV at any time, for free. Read the [privacy policy](../privacy/).
+The diary lives on your iPhone. Export everything to CSV at any time, for free. Read the [privacy policy](/privacy/).

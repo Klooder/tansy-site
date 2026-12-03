@@ -4,47 +4,167 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#FBF6EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C1715" media="(prefers-color-scheme: dark)">
 <meta name="description" content="A private diary for perimenopause and menopause: one tap per hot flash, periods, HRT dose dates and a printable report for your doctor.">
-<title>Tansy: Menopause Tracker</title>
-<link rel="stylesheet" href="styles.css">
+<title>Tansy: Menopause Tracker for iPhone</title>
+<link rel="canonical" href="https://tansytracker.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tansy">
+<meta property="og:title" content="Tansy: Menopause Tracker for iPhone">
+<meta property="og:description" content="A private diary for perimenopause and menopause: one tap per hot flash, periods, HRT dose dates and a printable report for your doctor.">
+<meta property="og:url" content="https://tansytracker.com/">
+<meta property="og:image" content="https://tansytracker.com/img/1-today.jpg">
+<meta name="apple-itunes-app" content="app-id=6822306882, affiliate-data=pt=129329630&amp;ct=site-home">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "Tansy: Menopause Tracker",
+ "operatingSystem": "iOS",
+ "applicationCategory": "HealthApplication",
+ "url": "https://tansytracker.com/",
+ "downloadUrl": "https://apps.apple.com/us/app/tansy-menopause-tracker/id6822306882",
+ "description": "A private diary for perimenopause and menopause: one tap per hot flash, periods, HRT dose dates and a printable report for your doctor.",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD"
+ }
+}
+</script>
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/styles.css">
 </head>
-<body>
-<div class="page">
-<header>
-<a class="site-name" href="./">Tansy</a>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="brand" href="/"><img src="/img/icon.png" width="36" height="36" alt="">Tansy</a>
+<nav aria-label="Main"><a href="/guides/">Guides</a><a class="button button-small" href="https://apps.apple.com/us/app/tansy-menopause-tracker/id6822306882?pt=129329630&amp;ct=site-home">Get the app</a></nav>
 </header>
-<main>
-<h1>Tansy</h1>
-<p>A diary for perimenopause and menopause, for the years when your body changes faster than your appointments come round.</p>
-<ul>
-<li><strong>One tap per hot flash.</strong> Tansy notes the time, so the nights and the hours they gather around show up on their own.</li>
-<li><strong>A daily check-in in seconds.</strong> Rate the day, tap the symptoms that came. Nothing is required, and a skipped day stays blank.</li>
-<li><strong>Periods, HRT and dose changes</strong>, with their dates on the calendar and the charts.</li>
-<li><strong>A PDF for your doctor</strong> with the Greene Climacteric Scale, filled in from your diary and checked by you.</li>
-<li><strong>No account.</strong> Your diary stays on your iPhone; we never see it.</li>
-</ul>
-<p>Tansy is free to use. Tansy Pro adds the doctor report, 90-day charts and Apple Health values in the charts.</p>
-<p>Coming soon to the App Store for iPhone.</p>
-<h2>Read more</h2>
-<ul>
-<li><a href="hot-flash-tracker/">A hot flash tracker that takes one tap</a></li>
-<li><a href="perimenopause-symptom-diary/">A perimenopause symptom diary for irregular months</a></li>
-<li><a href="menopause-symptom-checklist-for-doctor/">A menopause symptom checklist to take to your doctor</a> — with a free printable copy of the Greene Climacteric Scale</li>
-</ul>
+<main id="main">
+<section class="wrap hero">
+  <div>
+    <h1>A diary for perimenopause and menopause.</h1>
+    <p class="lede">Tansy is an iPhone app: one tap per hot flash, periods and HRT dates on one calendar, and a printed summary to take to your next appointment.</p>
+    <p class="act"><a class="button" href="https://apps.apple.com/us/app/tansy-menopause-tracker/id6822306882?pt=129329630&amp;ct=site-home">Download on the App Store</a><span class="small">Free. No account, no sign-up.</span></p>
+  </div>
+  <figure class="phone"><img src="/img/1-today.jpg" width="640" height="1391" alt="Tansy&#x27;s Today screen: overall wellbeing from 1 to 5, a Hot flash button with today&#x27;s count, the period section and a list of symptoms"></figure>
+</section>
+
+<section class="try" aria-labelledby="q">
+  <div class="wrap">
+    <div>
+      <h2 id="q">One tap per hot flash</h2>
+      <p class="intro">Press the button when one starts and Tansy notes the time. Try it here. Nothing you tap on this page is saved or sent.</p>
+      <div class="tap">
+        <button type="button" class="flash" id="flash">Hot flash</button>
+        <p class="count" aria-hidden="true"><strong id="count">0</strong> today</p>
+      </div>
+      <p class="say" id="say" aria-live="polite">Tap the button to see what one entry looks like.</p>
+    </div>
+    <aside class="hours" aria-label="Example chart: hot flashes by hour of day">
+      <h3>By hour of day <span>example</span></h3>
+      <div class="bars" id="bars" aria-hidden="true"><i data-h="0" style="--n:2"></i><i data-h="1" style="--n:7"></i><i data-h="2" style="--n:9"></i><i data-h="3" style="--n:9"></i><i data-h="4" style="--n:5"></i><i data-h="5" style="--n:1"></i><i data-h="6" style="--n:0"></i><i data-h="7" style="--n:7"></i><i data-h="8" style="--n:5"></i><i data-h="9" style="--n:5"></i><i data-h="10" style="--n:6"></i><i data-h="11" style="--n:5"></i><i data-h="12" style="--n:2"></i><i data-h="13" style="--n:6"></i><i data-h="14" style="--n:2"></i><i data-h="15" style="--n:4"></i><i data-h="16" style="--n:3"></i><i data-h="17" style="--n:5"></i><i data-h="18" style="--n:6"></i><i data-h="19" style="--n:6"></i><i data-h="20" style="--n:7"></i><i data-h="21" style="--n:3"></i><i data-h="22" style="--n:1"></i><i data-h="23" style="--n:6"></i></div>
+      <p class="axis" aria-hidden="true"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span></p>
+      <p class="small">Tansy draws this from the times it noted. Your tap lands in the current hour.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="wrap features" aria-labelledby="f-title">
+  <h2 id="f-title">Keep the dates, see the hours, take paper to the appointment.</h2>
+
+  <div class="row">
+    <figure class="phone"><img src="/img/4-calendar.jpg" width="640" height="1391" alt="Tansy&#x27;s Calendar screen: a month with wellbeing shades, hot flash dots, a period and markers for the HRT start and a dose change" loading="lazy"></figure>
+    <div>
+      <h3>Periods, hot flashes and HRT dates on one calendar</h3>
+      <p>Mark a period whenever it arrives, however irregular. Record each HRT dose change on the day it happened. Tansy never asks for a last-period date and never predicts the next one.</p>
+      <p class="tag">Free</p>
+    </div>
+  </div>
+
+  <div class="row flip">
+    <figure class="phone"><img src="/img/5-hours.jpg" width="640" height="1391" alt="Tansy&#x27;s Trends screen: hot flashes per day split into day and night, with sleep hours drawn beside them, and a chart of hot flashes by hour of day" loading="lazy"></figure>
+    <div>
+      <h3>See when they come, next to how you slept</h3>
+      <p>Hot flashes per day, with the night ones kept apart, and the hours they gather around. If you use Apple Health, sleep and heart-rate variability can be drawn next to them.</p>
+      <p class="tag">Health values in charts: Pro</p>
+    </div>
+  </div>
+
+  <div class="row">
+    <figure class="phone"><img src="/img/8-report-preview.jpg" width="640" height="1391" alt="Tansy&#x27;s Report screen: a preview of the printable report for a doctor" loading="lazy"></figure>
+    <div>
+      <h3>Paper for the appointment</h3>
+      <p>A PDF made for a doctor: how many hot flashes, which symptoms and when, your HRT history, and the Greene Climacteric Scale. Tansy fills in that questionnaire from your diary, and you check every answer before it is printed.</p>
+      <p class="tag">Pro</p>
+    </div>
+  </div>
+</section>
+
+<section class="price" aria-labelledby="p-title">
+  <div class="wrap">
+    <h2 id="p-title">Free to track. Pro when you need the report.</h2>
+    <div class="plans">
+      <div>
+        <h3>Free</h3>
+        <p class="soft">Free, and stays free.</p>
+        <ul><li>Hot flash log and the daily check-in</li><li>Periods, HRT and dose changes</li><li>Calendar and 30-day charts</li><li>Apple Health connection</li><li>Export to CSV</li></ul>
+      </div>
+      <div>
+        <h3>Tansy Pro</h3>
+        <p class="soft">Monthly, yearly or a one-time purchase. Prices are shown in the App Store.</p>
+        <ul><li>The doctor report with the Greene Climacteric Scale</li><li>90-day charts</li><li>Apple Health values in the charts</li></ul>
+        <p class="small">Subscribing for a month before an appointment and cancelling afterwards is a perfectly good way to use it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap cond" aria-labelledby="c-title">
+  <h2 id="c-title">Guides</h2>
+  <ul class="guide-list">
+    <li><a href="/hot-flash-tracker/">A hot flash tracker that takes one tap</a><span>A count for each day, nights kept apart, and the hours they gather around.</span></li>
+    <li><a href="/perimenopause-symptom-diary/">A perimenopause symptom diary for irregular months</a><span>A check-in that takes seconds, periods however they come, HRT and dose changes.</span></li>
+    <li><a href="/menopause-symptom-checklist-for-doctor/">A menopause symptom checklist to take to your doctor</a><span>The Greene Climacteric Scale, with a free printable copy.</span></li>
+  </ul>
+</section>
+
+<section class="wrap faq" aria-labelledby="q-title">
+  <h2 id="q-title">Questions</h2>
+  <details><summary>Do I need an account?</summary><p>No. There is nothing to sign up for. Your diary is kept on your iPhone and nowhere else.</p></details>
+  <details><summary>What data does Tansy collect?</summary><p>None. The App Store privacy label reads "Data Not Collected".</p></details>
+  <details><summary>What if I miss days?</summary><p>A day without an entry stays blank. It is never counted as "no symptoms", and past days can be filled in later. There are no streaks.</p></details>
+  <details><summary>Does Tansy predict my next period?</summary><p>No. Tansy never asks for a last-period date and never predicts the next one. A long gap is shown as a fact.</p></details>
+  <details><summary>Do I need Apple Health?</summary><p>No. The Health connection is optional and can be switched off at any time.</p></details>
+  <details><summary>Does Tansy give medical advice?</summary><p>No. Tansy keeps a record of what you enter. It is not a medical device, and questions about your health and treatment belong with your clinician.</p></details>
+  <details><summary>Which phones does it run on?</summary><p>iPhone with iOS 17 or later.</p></details>
+</section>
+
+<section class="close" aria-labelledby="e-title">
+  <div class="wrap">
+    <h2 id="e-title">Start with one tap.</h2>
+    <a class="button" href="https://apps.apple.com/us/app/tansy-menopause-tracker/id6822306882?pt=129329630&amp;ct=site-home">Download on the App Store</a>
+  </div>
+</section>
+<script src="/home.js" defer></script>
+
 </main>
-<footer>
+<footer class="site-footer">
 <nav aria-label="Site">
 <ul>
-<li><a href="./">Home</a></li>
-<li><a href="hot-flash-tracker/">Hot flash tracker</a></li>
-<li><a href="perimenopause-symptom-diary/">Symptom diary</a></li>
-<li><a href="menopause-symptom-checklist-for-doctor/">Checklist for your doctor</a></li>
-<li><a href="privacy/">Privacy Policy</a></li>
-<li><a href="support/">Support</a></li>
+<li><a href="/">Home</a></li>
+<li><a href="/guides/">Guides</a></li>
+<li><a href="/privacy/">Privacy Policy</a></li>
+<li><a href="/support/">Support</a></li>
 </ul>
 </nav>
-<p class="small">Tansy records what you log. It is not a medical device and does not give medical advice.</p>
+<p class="small">Tansy keeps a record of what you enter. It is not a medical device and does not give medical advice.</p>
 </footer>
-</div>
 </body>
 </html>

@@ -1,6 +1,9 @@
 title: Hot flash tracker — Tansy
 description: Count hot flashes and night sweats with one tap. Tansy records the time, separates day from night and shows the hours they gather around.
 path: hot-flash-tracker/
+kind: guide
+updated: 2026-10-15
+campaign: site-hot-flash-tracker
 ---
 # A hot flash tracker that takes one tap
 
@@ -19,4 +22,4 @@ Hot flashes sit beside the rest of your diary: sleep quality, mood, the days of 
 Tansy Pro turns the counts into a report you can print: hot flashes per day and per night, the hours they peak, and how often you rated them severe. Numbers from your own entries, with no conclusions added.
 
 ## Private
-No account, no sign-up, nothing sent anywhere. Read the [privacy policy](../privacy/).
+No account, no sign-up, nothing sent anywhere. Read the [privacy policy](/privacy/).

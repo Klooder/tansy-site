@@ -8,4 +8,4 @@ Questions or feedback about Tansy? Email [support@usesoftly.com](mailto:support@
 
 Your diary is stored only on your iPhone, so we can't see it. If something went wrong, a short description of what you were doing helps most.
 
-[Privacy Policy](../privacy/)
+[Privacy Policy](/privacy/)
