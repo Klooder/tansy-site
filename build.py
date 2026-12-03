@@ -314,6 +314,9 @@ def page(meta: dict, markdown: str, pages: list[dict]) -> str:
         f'<meta name="apple-itunes-app" content="app-id={APP_ID}, affiliate-data={html.escape(campaign(meta))}">\n'
         + structured_data(meta, url))
     robots = '<meta name="robots" content="noindex">\n' if is_404 else ""
+    if not meta["path"]:
+        # Google Search Console ownership; keep it, or the property stops being verified.
+        robots += '<meta name="google-site-verification" content="Uw670MFKPaKQikjZ2Mo2IAdykJ02PhXR8Rcy3SjI5S0">\n'
 
     return f"""<!doctype html>
 <html lang="en">
