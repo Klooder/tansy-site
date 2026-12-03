@@ -191,7 +191,7 @@ def related(meta: dict, pages: list[dict]) -> str:
     rows = "\n".join(f'<li><a href="/{m["path"]}">{html.escape(m["heading"])}</a></li>'
                      for m in sorted(others, key=lambda m: m["path"]))
     return (f'<nav class="related" aria-labelledby="related-title">\n'
-            f'<h2 id="related-title">More guides</h2>\n<ul>\n{rows}\n</ul>\n</nav>')
+            f'<h2 id="related-title">More reading</h2>\n<ul>\n{rows}\n</ul>\n</nav>')
 
 
 def strip() -> str:
