@@ -48,7 +48,7 @@ The NHS says symptoms usually last 7 to 9 years, sometimes longer, and can chang
 Both sources single out one thing. The NHS says any vaginal bleeding after 12 or more months without a period needs checking by a GP, even if it happened once or is only spotting. It is not usually serious, but it can be a sign of cancer.
 
 ## Bringing the list to an appointment
-The Office on Women's Health suggests bringing your symptoms, health history, any past hormone therapy and the time since your last period to a visit. Tansy prints these as a dated summary, and there is a free [printable symptom checklist](/menopause-symptom-checklist-for-doctor/).
+The Office on Women's Health suggests bringing your symptoms, health history, any past hormone therapy and the time since your last period to a visit. More in [What to bring to a menopause appointment](/what-to-bring-to-a-menopause-appointment/). Tansy prints these as a dated summary, and there is a free [printable symptom checklist](/menopause-symptom-checklist-for-doctor/).
 
 ## Sources
 - [NHS: Symptoms of menopause and perimenopause](https://www.nhs.uk/conditions/menopause/symptoms/), reviewed May 2026.

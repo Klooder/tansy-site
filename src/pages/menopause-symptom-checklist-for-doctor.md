@@ -24,3 +24,5 @@ The checklist describes how you feel; it does not diagnose anything. Your clinic
 Tansy can prepare this page for you. It pre-fills each answer from what you logged over the report period — for example, item 19 from the hot flashes you recorded — and shows every answer for you to confirm or change before anything is printed. The page then goes at the end of your report, with your previous answers next to the new ones if you made a report before.
 
 Tansy is free to use; the report is part of Tansy Pro.
+
+For the rest of what to take with you, read [What to bring to a menopause appointment](/what-to-bring-to-a-menopause-appointment/).

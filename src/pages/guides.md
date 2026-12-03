@@ -20,3 +20,4 @@ Plain explanations, each with its sources listed.
 - [How long do hot flashes last?](/how-long-do-hot-flashes-last/)
 - [Early and premature menopause](/early-menopause/)
 - [Types of HRT](/types-of-hrt/)
+- [What to bring to a menopause appointment](/what-to-bring-to-a-menopause-appointment/)
