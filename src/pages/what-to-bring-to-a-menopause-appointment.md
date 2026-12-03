@@ -24,7 +24,7 @@ The Office on Women's Health singles out cancer, blood clots and heart disease. 
 What it was, in which form, and when it started or changed. The NHS says the type of HRT offered depends on whether you still have periods and whether you have had a hysterectomy, so those two facts belong here too. The forms are described in [Types of HRT](/types-of-hrt/).
 
 ## 4. How long since your last period
-A date, or the best estimate you have. Menopause is reached after 12 months in a row without a period If periods are still coming, how they have changed: closer together or further apart, heavier or lighter, skipped.
+A date, or the best estimate you have. Menopause is reached after 12 months in a row without a period. If periods are still coming, how they have changed: closer together or further apart, heavier or lighter, skipped.
 
 If you use hormonal contraception, say which. The NHS notes that some methods stop periods or make them irregular, which makes the gap harder to read.
 
