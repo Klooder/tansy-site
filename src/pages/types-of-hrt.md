@@ -1,8 +1,8 @@
-title: Types of HRT: Tablets, Patches, Gel, Spray | Tansy
-description: The forms HRT comes in, as described by the NHS: tablets, patches, gel, spray, vaginal estrogen and the IUS, plus sequential and continuous routines.
+title: Types of HRT and Names of HRT Tablets and Patches | Tansy
+description: The types of HRT and the UK brand names the NHS lists for each: estrogen-only, sequential and continuous combined, vaginal estrogen and tibolone.
 path: types-of-hrt/
 kind: article
-updated: 2026-12-03
+updated: 2026-12-17
 ---
 # Types of HRT
 
@@ -12,6 +12,18 @@ Hormone replacement therapy (HRT) replaces hormones that fall around menopause. 
 HRT can contain estrogen, a progestogen, or both.
 - **Combined HRT** has estrogen and a progestogen. The NHS says people who still have a womb need both.
 - **Estrogen-only HRT** is used after a hysterectomy.
+
+## Names of HRT tablets, patches and other products
+These are UK brand names as the NHS groups them. Several groups cover more than one form, and the NHS lists do not say which form each brand is.
+
+- **Estrogen-only (tablets, patches, gel and spray):** Estradot, Evorel, FemSeven, Lenzetto, Oestrogel, Progynova, Sandrena.
+- **Sequential combined (tablets and patches):** Elleste Duet, Evorel Sequi, Femoston, FemSeven Sequi, Novofem.
+- **Continuous combined (tablets, capsules and patches):** Bijuve, Evorel Conti, Femoston Conti, FemSeven Conti, Kliofem, Kliovance.
+- **Progestogen used alongside estrogen (capsules):** Utrogestan, which is micronised progesterone.
+- **Vaginal estrogen (tablets, pessaries, cream, gel and ring):** Blissel, Estriol, Estring, Gina, Imvaggis, Ovesse, Vagifem, Vagirux.
+- **Tibolone (tablets):** Livial.
+
+The lists are not complete, and names differ between countries. The NHS pages do not say which HRT is prescribed most often.
 
 ## The forms
 - **Tablets.** One of the most common forms, usually taken once a day. Available as estrogen-only and combined.
@@ -35,6 +47,11 @@ The NHS says HRT usually starts at a low dose, which may be increased later, and
 A change of dose or type is easier to discuss at a review when its date is written down. In Tansy an HRT entry is a patch, gel, spray, tablet or vaginal product, and each dose change is a dated marker on the calendar next to your symptoms. See the [perimenopause symptom diary](/perimenopause-symptom-diary/).
 
 ## Sources
+- [NHS: Hormone replacement therapy (HRT)](https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/), read December 2026.
+- [NHS: Continuous combined HRT](https://www.nhs.uk/medicines/continuous-combined-hrt/), reviewed November 2026.
+- [NHS: Vaginal oestrogen](https://www.nhs.uk/medicines/vaginal-oestrogen/), reviewed November 2026.
+- [NHS: Utrogestan](https://www.nhs.uk/medicines/utrogestan/), reviewed November 2026.
+- [NHS: Tibolone](https://www.nhs.uk/medicines/tibolone/), reviewed October 2026.
 - [NHS: Types of hormone replacement therapy (HRT)](https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/types-of-hormone-replacement-therapy-hrt/), reviewed March 2023.
 - [NHS: About hormone replacement therapy (HRT)](https://www.nhs.uk/medicines/hormone-replacement-therapy-hrt/about-hormone-replacement-therapy-hrt/), reviewed February 2023.
 
